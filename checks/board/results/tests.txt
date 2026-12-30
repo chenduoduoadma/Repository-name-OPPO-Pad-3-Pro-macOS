@@ -1,0 +1,23 @@
+test_all_individual_axes_invert (test_opd2401.OPD2401.test_all_individual_axes_invert) ... ok
+test_audio_controller_mapping (test_opd2401.OPD2401.test_audio_controller_mapping) ... ok
+test_command_drift (test_opd2401.OPD2401.test_command_drift) ... ok
+test_coordinate_corners (test_opd2401.OPD2401.test_coordinate_corners) ... ok
+test_cpu_model_and_path_mismatch (test_opd2401.OPD2401.test_cpu_model_and_path_mismatch) ... ok
+test_display_programs (test_opd2401.OPD2401.test_display_programs) ... ok
+test_duplicate_amplifier (test_opd2401.OPD2401.test_duplicate_amplifier) ... ok
+test_locked_model_is_not_accepted_for_install (test_opd2401.OPD2401.test_locked_model_is_not_accepted_for_install) ... ok
+test_outside_digitizer (test_opd2401.OPD2401.test_outside_digitizer) ... ok
+test_partial_snapshot (test_opd2401.OPD2401.test_partial_snapshot) ... ok
+test_pen_limits (test_opd2401.OPD2401.test_pen_limits) ... ok
+test_sensor_and_storage_drift (test_opd2401.OPD2401.test_sensor_and_storage_drift) ... ok
+test_static_cpu_fragment (test_opd2401.OPD2401.test_static_cpu_fragment) ... ok
+test_ten_contacts_and_duplicate (test_opd2401.OPD2401.test_ten_contacts_and_duplicate) ... ok
+test_timing_drift (test_opd2401.OPD2401.test_timing_drift) ... ok
+test_transport_drift (test_opd2401.OPD2401.test_transport_drift) ... ok
+test_truncation (test_opd2401.OPD2401.test_truncation) ... ok
+test_wrong_board_or_lock_fields (test_opd2401.OPD2401.test_wrong_board_or_lock_fields) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.140s
+
+OK

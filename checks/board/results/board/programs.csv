@@ -1,0 +1,14 @@
+﻿指令组,OPPO包数,UniXNU包数,传输模式一致,归一化数据一致
+CabcOff,3,3,True,True
+CabcStillImage,3,3,True,True
+CabcUi,3,3,True,True
+CabcVideo,3,3,True,True
+Hz120,2,2,True,True
+Hz144,2,2,True,True
+Hz30,2,2,True,True
+Hz48,2,2,True,True
+Hz50,2,2,True,True
+Hz60,2,2,True,True
+Hz90,2,2,True,True
+Off,2,2,True,True
+On,125,125,True,True

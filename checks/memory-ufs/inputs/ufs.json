@@ -1,0 +1,48 @@
+{
+  "pairs": {
+    "PHY": {
+      "oppo": [
+        30932992,
+        8192
+      ],
+      "unixnu": [
+        30932992,
+        8192
+      ]
+    },
+    "HCI": {
+      "oppo": [
+        30949376,
+        12288
+      ],
+      "unixnu": [
+        30949376,
+        12288
+      ]
+    },
+    "MCQ_SQD": {
+      "oppo": [
+        31084544,
+        8192
+      ],
+      "unixnu": [
+        31084544,
+        8192
+      ]
+    },
+    "MCQ_VS": {
+      "oppo": [
+        31080448,
+        16
+      ],
+      "unixnu": [
+        31080448,
+        16
+      ]
+    }
+  },
+  "oppo_stream": 96,
+  "mac_stream": 96,
+  "mac_data_sector": 4096,
+  "oppo_logical_block_size": null
+}

@@ -1,0 +1,51 @@
+/* OPD2401 offline draft. Requires a separate base with cpu0..cpu7 labels.
+ * Core types from Android; cluster hints from UniXNU-caihong, pending runtime validation.
+ * See inputs/cpu_reference.json for source revisions. This is not a device tree blob. */
+
+/* Android CPU 0: cpu@0 */
+&cpu0 {
+    compatible = "arm,cortex-a520";
+    unixnu,cluster-type = "E";
+};
+
+/* Android CPU 1: cpu@100 */
+&cpu1 {
+    compatible = "arm,cortex-a520";
+    unixnu,cluster-type = "E";
+};
+
+/* Android CPU 2: cpu@200 */
+&cpu2 {
+    compatible = "arm,cortex-a720";
+    unixnu,cluster-type = "P";
+};
+
+/* Android CPU 3: cpu@300 */
+&cpu3 {
+    compatible = "arm,cortex-a720";
+    unixnu,cluster-type = "P";
+};
+
+/* Android CPU 4: cpu@400 */
+&cpu4 {
+    compatible = "arm,cortex-a720";
+    unixnu,cluster-type = "P";
+};
+
+/* Android CPU 5: cpu@500 */
+&cpu5 {
+    compatible = "arm,cortex-a720";
+    unixnu,cluster-type = "P";
+};
+
+/* Android CPU 6: cpu@600 */
+&cpu6 {
+    compatible = "arm,cortex-a720";
+    unixnu,cluster-type = "P";
+};
+
+/* Android CPU 7: cpu@700 */
+&cpu7 {
+    compatible = "arm,cortex-x4";
+    unixnu,cluster-type = "P";
+};

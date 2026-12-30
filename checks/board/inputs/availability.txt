@@ -1,0 +1,16 @@
+OPD2401
+OP5D76L1
+23926
+_b
+1
+locked
+green
+1
+mtp,adb
+unavailable /sys/firmware/fdt
+unavailable /sys/firmware/devicetree/base/memory*/reg
+readable /sys/firmware/devicetree/base/reserved-memory
+unavailable /sys/devices/system/memory/block_size_bytes
+unavailable /sys/block/sda/queue/logical_block_size
+unavailable /sys/block/sda/sda14/start
+unavailable /sys/block/sda/sda14/size

@@ -1,0 +1,55 @@
+{
+  "source": "https://github.com/oppo-source/android_kernel_modules_and_devicetree_oppo_sm8650/blob/99e3447041a14fdbf7573aeeeefb431838298e31/kernel_platform/qcom/proprietary/devicetree/qcom/pineapple.dtsi#L57-L203",
+  "linux": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h#L85-L96",
+  "linux_blob": "d7c7163ead953cf3db6c396b3ac9a060336db52d",
+  "board": "https://github.com/breezeczz/UniXNU-caihong/blob/61f63c4f2547f3c8ce738542640aa856c62b3d65/dts/opd2404.dts#L24-L33",
+  "parts": {
+    "d80": "cortex-a520",
+    "d81": "cortex-a720",
+    "d82": "cortex-x4"
+  },
+  "nodes": [
+    "0",
+    "100",
+    "200",
+    "300",
+    "400",
+    "500",
+    "600",
+    "700"
+  ],
+  "types": [
+    [
+      "cortex-a520",
+      "E"
+    ],
+    [
+      "cortex-a520",
+      "E"
+    ],
+    [
+      "cortex-a720",
+      "P"
+    ],
+    [
+      "cortex-a720",
+      "P"
+    ],
+    [
+      "cortex-a720",
+      "P"
+    ],
+    [
+      "cortex-a720",
+      "P"
+    ],
+    [
+      "cortex-a720",
+      "P"
+    ],
+    [
+      "cortex-x4",
+      "P"
+    ]
+  ]
+}

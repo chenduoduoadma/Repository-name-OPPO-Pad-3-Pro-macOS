@@ -1,0 +1,15 @@
+test_128mib_case (test_audit.Layout.test_128mib_case) ... ok
+test_bad_data_rejected (test_audit.Layout.test_bad_data_rejected) ... ok
+test_conflict_is_detected (test_audit.Layout.test_conflict_is_detected) ... ok
+test_half_open_and_granularity (test_audit.Layout.test_half_open_and_granularity) ... ok
+test_inconsistent_ufs (test_audit.Layout.test_inconsistent_ufs) ... ok
+test_luns (test_audit.Layout.test_luns) ... ok
+test_metadata_only (test_audit.Layout.test_metadata_only) ... ok
+test_overlap_between_reference_banks (test_audit.Layout.test_overlap_between_reference_banks) ... ok
+test_reference_intersections (test_audit.Layout.test_reference_intersections) ... ok
+test_snapshot_has_no_geometry (test_audit.Layout.test_snapshot_has_no_geometry) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.049s
+
+OK

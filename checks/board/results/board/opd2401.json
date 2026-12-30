@@ -1,0 +1,272 @@
+{
+  "scope": "OFFLINE_EVIDENCE_ONLY",
+  "device": "OPD2401",
+  "code": "OP5D76L1",
+  "project": "23926",
+  "soc": "SM8650",
+  "build": "OPD2401_16.0.5.1201(CN01C20P01)",
+  "slot": "_b",
+  "lock": "locked",
+  "main_model_match": false,
+  "fork_model_match": false,
+  "fork_project_match": true,
+  "display": {
+    "pixels": [
+      3000,
+      2120
+    ],
+    "split": [
+      1500,
+      1500
+    ],
+    "timing": [
+      [
+        30,
+        20,
+        100,
+        118,
+        2,
+        208,
+        7094,
+        true
+      ],
+      [
+        48,
+        20,
+        100,
+        118,
+        2,
+        208,
+        3560,
+        true
+      ],
+      [
+        50,
+        20,
+        100,
+        118,
+        2,
+        208,
+        3324,
+        true
+      ],
+      [
+        60,
+        20,
+        100,
+        118,
+        2,
+        208,
+        2382,
+        true
+      ],
+      [
+        90,
+        20,
+        100,
+        118,
+        2,
+        208,
+        811,
+        true
+      ],
+      [
+        120,
+        20,
+        100,
+        118,
+        2,
+        208,
+        26,
+        true
+      ],
+      [
+        144,
+        20,
+        38,
+        57,
+        2,
+        208,
+        26,
+        true
+      ]
+    ],
+    "programs": [
+      [
+        "CabcOff",
+        3,
+        3,
+        true,
+        true
+      ],
+      [
+        "CabcStillImage",
+        3,
+        3,
+        true,
+        true
+      ],
+      [
+        "CabcUi",
+        3,
+        3,
+        true,
+        true
+      ],
+      [
+        "CabcVideo",
+        3,
+        3,
+        true,
+        true
+      ],
+      [
+        "Hz120",
+        2,
+        2,
+        true,
+        true
+      ],
+      [
+        "Hz144",
+        2,
+        2,
+        true,
+        true
+      ],
+      [
+        "Hz30",
+        2,
+        2,
+        true,
+        true
+      ],
+      [
+        "Hz48",
+        2,
+        2,
+        true,
+        true
+      ],
+      [
+        "Hz50",
+        2,
+        2,
+        true,
+        true
+      ],
+      [
+        "Hz60",
+        2,
+        2,
+        true,
+        true
+      ],
+      [
+        "Hz90",
+        2,
+        2,
+        true,
+        true
+      ],
+      [
+        "Off",
+        2,
+        2,
+        true,
+        true
+      ],
+      [
+        "On",
+        125,
+        125,
+        true,
+        true
+      ]
+    ],
+    "same_timing": true,
+    "same_programs": true,
+    "panel_id_read": false
+  },
+  "input": {
+    "width": 21200,
+    "height": 30000,
+    "max_contacts": 10,
+    "levels": 16384,
+    "tilt": 60,
+    "mapping": "y,max_x-x",
+    "tilt_mapping": "ty,-tx",
+    "spi": "a90000"
+  },
+  "sensors": [
+    "bu52053nvx",
+    "icm4x607",
+    "mmc56x3x",
+    "tcs3701"
+  ],
+  "audio_by_controller": [
+    [
+      4,
+      "qupv3_hub_i2c7",
+      "0x99c000",
+      "0x34",
+      1,
+      1
+    ],
+    [
+      4,
+      "qupv3_hub_i2c7",
+      "0x99c000",
+      "0x35",
+      1,
+      3
+    ],
+    [
+      4,
+      "qupv3_hub_i2c7",
+      "0x99c000",
+      "0x37",
+      1,
+      5
+    ],
+    [
+      7,
+      "qupv3_hub_i2c4",
+      "0x990000",
+      "0x34",
+      0,
+      0
+    ],
+    [
+      7,
+      "qupv3_hub_i2c4",
+      "0x990000",
+      "0x35",
+      0,
+      2
+    ],
+    [
+      7,
+      "qupv3_hub_i2c4",
+      "0x990000",
+      "0x37",
+      0,
+      6
+    ]
+  ],
+  "storage_aliases": {
+    "super": "sda13",
+    "userdata": "sda14"
+  },
+  "memory_reported_kib": 15894432,
+  "unverified": [
+    "bootloader interface",
+    "physical memory and reserved regions",
+    "UFS geometry",
+    "physical LCD assembly",
+    "amp chip IDs and speaker calibration",
+    "XNU driver behavior"
+  ],
+  "bootable": false,
+  "installation_supported": false
+}

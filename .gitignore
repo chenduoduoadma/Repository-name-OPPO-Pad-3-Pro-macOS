@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+hardware/OPD2401_*.txt
+checks/*/results/recheck*/
+*.img
+*.bin
+*.zip
+*.bundle
+.env

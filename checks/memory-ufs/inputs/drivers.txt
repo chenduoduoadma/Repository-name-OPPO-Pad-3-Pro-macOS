@@ -1,0 +1,22 @@
+[command]
+for d in /sys/bus/platform/devices/1d84000.ufshc /sys/bus/platform/devices/1d80000.ufsphy_mem /sys/bus/platform/devices/*apps-smmu; do echo "device=$d"; readlink "$d/driver"; readlink "$d/driver/module"; readlink "$d/iommu_group"; done; ls -1 /sys/module | grep -E '(^ufshcd|ufs_qcom|^phy_qcom_ufs|^arm_smmu|^qcom_smmu|^qcom_arm_smmu)'
+[result]
+device=/sys/bus/platform/devices/1d84000.ufshc
+../../../../bus/platform/drivers/ufshcd-qcom
+../../../../module/ufs_qcom
+../../../../kernel/iommu_groups/2
+device=/sys/bus/platform/devices/1d80000.ufsphy_mem
+../../../../bus/platform/drivers/ufs_qcom_phy_qmp_v4_pineapple
+../../../../module/phy_qcom_ufs_qmp_v4_pineapple
+device=/sys/bus/platform/devices/15000000.apps-smmu
+../../../../bus/platform/drivers/arm-smmu
+../../../../module/arm_smmu
+arm_smmu
+phy_qcom_ufs
+phy_qcom_ufs_qmp_v4
+phy_qcom_ufs_qmp_v4_crow
+phy_qcom_ufs_qmp_v4_pineapple
+phy_qcom_ufs_qrbtc_sdm845
+ufs_qcom
+ufshcd_core
+ufshcd_crypto_qti

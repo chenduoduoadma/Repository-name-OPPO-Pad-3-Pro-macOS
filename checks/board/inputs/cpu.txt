@@ -1,0 +1,41 @@
+OPD2401
+OP5D76L1
+23926
+OPD2401_11.F.26_2260_202608061906
+processor	: 0
+CPU implementer	: 0x41
+CPU part	: 0xd80
+processor	: 1
+CPU implementer	: 0x41
+CPU part	: 0xd80
+processor	: 2
+CPU implementer	: 0x41
+CPU part	: 0xd81
+processor	: 3
+CPU implementer	: 0x41
+CPU part	: 0xd81
+processor	: 4
+CPU implementer	: 0x41
+CPU part	: 0xd81
+processor	: 5
+CPU implementer	: 0x41
+CPU part	: 0xd81
+processor	: 6
+CPU implementer	: 0x41
+CPU part	: 0xd81
+processor	: 7
+CPU implementer	: 0x41
+CPU part	: 0xd82
+0-7
+0-7
+/sys/bus/cpu/devices/cpu0/of_node ../../../../firmware/devicetree/base/cpus/cpu@0
+/sys/bus/cpu/devices/cpu1/of_node ../../../../firmware/devicetree/base/cpus/cpu@100
+/sys/bus/cpu/devices/cpu2/of_node ../../../../firmware/devicetree/base/cpus/cpu@200
+/sys/bus/cpu/devices/cpu3/of_node ../../../../firmware/devicetree/base/cpus/cpu@300
+/sys/bus/cpu/devices/cpu4/of_node ../../../../firmware/devicetree/base/cpus/cpu@400
+/sys/bus/cpu/devices/cpu5/of_node ../../../../firmware/devicetree/base/cpus/cpu@500
+/sys/bus/cpu/devices/cpu6/of_node ../../../../firmware/devicetree/base/cpus/cpu@600
+/sys/bus/cpu/devices/cpu7/of_node ../../../../firmware/devicetree/base/cpus/cpu@700
+1
+green
+1

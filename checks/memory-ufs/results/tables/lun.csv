@@ -1,0 +1,7 @@
+﻿LUN,Linux设备,分区节点数,可见编号,选取的类别别名,逻辑块字节,起止及容量
+0,sda,14,1–14,metadata=sda10 / persist=sda2 / super=sda13 / userdata=sda14,未读到,未读到
+1,sdb,6,1–6,未选取,未读到,未读到
+2,sdc,6,1–6,未选取,未读到,未读到
+3,sdd,8,1–8,未选取,未读到,未读到
+4,sde,91,1–91,boot_a=sde13 / boot_b=sde48 / dtbo_a=sde17 / dtbo_b=sde52 / init_boot_a=sde32 / init_boot_b=sde66 / recovery_a=sde28 / recovery_b=sde62 / vendor_boot_a=sde24 / vendor_boot_b=sde59,未读到,未读到
+5,sdf,14,1–14,未选取,未读到,未读到

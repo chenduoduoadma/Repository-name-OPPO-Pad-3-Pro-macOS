@@ -1,0 +1,75 @@
+OPD2401
+OP5D76L1
+23926
+OPD2401_11.F.26_2260_202608061906
+_b
+1
+green
+1
+mtp,adb
+6.1.141-android14-11-o-g5cdab3b518c1
+4096
+MemTotal:       15894432 kB
+/dev/block/by-name
+141
+/dev/block/bootdevice/by-name
+135
+unavailable /sys/firmware/fdt
+unavailable /sys/firmware/devicetree/base/memory/reg
+unavailable /proc/iomem
+unavailable /proc/partitions
+unavailable /sys/devices/system/memory/block_size_bytes
+unavailable /sys/block/sda/size
+unavailable /sys/block/sda/queue/logical_block_size
+unavailable /sys/block/sda/sda14/start
+unavailable /sys/block/sda/sda14/size
+unavailable /sys/block/sda/sda14/uevent
+/system/bin/lpdump
+/system/bin/getconf
+/system/bin/df
+my_bigball_b
+my_carrier_b
+my_company_b
+my_engineering_b
+my_heytap_b
+my_manifest_b
+my_preload_b
+my_product_b
+my_region_b
+my_stock_b
+odm_b
+product_b
+system_b
+system_dlkm_b
+system_ext_b
+vendor_b
+vendor_dlkm_b
+
+--- lpdump --slot=2 ---
+Failed to read metadata.
+
+--- 最后核对 Android 状态与 mapper ---
+OPD2401
+OPD2401_11.F.26_2260_202608061906
+_b
+1
+green
+1
+mtp,adb
+my_bigball_b
+my_carrier_b
+my_company_b
+my_engineering_b
+my_heytap_b
+my_manifest_b
+my_preload_b
+my_product_b
+my_region_b
+my_stock_b
+odm_b
+product_b
+system_b
+system_dlkm_b
+system_ext_b
+vendor_b
+vendor_dlkm_b

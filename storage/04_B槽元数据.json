@@ -1,0 +1,177 @@
+{
+ "enabled": true,
+ "partitions": [
+  {
+   "name": "system",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "994967552",
+   "fs_size": "984104960",
+   "fs_used": "984104960",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "system_ext",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "905129984",
+   "fs_size": "895238144",
+   "fs_used": "895238144",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "vendor",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "799891456",
+   "fs_size": "791142400",
+   "fs_used": "791142400",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "product",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "8949760",
+   "fs_size": "8773632",
+   "fs_used": "8773632",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "my_product",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "1425952768",
+   "fs_size": "1410412544",
+   "fs_used": "1410412544",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "odm",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "1627070464",
+   "fs_size": "1609351168",
+   "fs_used": "1609351168",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "my_engineering",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "335872",
+   "fs_size": "16384",
+   "fs_used": "16384",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "vendor_dlkm",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "48648192",
+   "fs_size": "47661056",
+   "fs_used": "47661056",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "system_dlkm",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "14544896",
+   "fs_size": "14184448",
+   "fs_used": "14184448",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "my_stock",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "3862560768",
+   "fs_size": "3820605440",
+   "fs_used": "3820605440",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "my_heytap",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "335872",
+   "fs_size": "4096",
+   "fs_used": "4096",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "my_carrier",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "335872",
+   "fs_size": "4096",
+   "fs_used": "4096",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "my_region",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "3289088",
+   "fs_size": "3174400",
+   "fs_used": "3174400",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "my_company",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "335872",
+   "fs_size": "4096",
+   "fs_used": "4096",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "my_preload",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "1204637696",
+   "fs_size": "1191501824",
+   "fs_used": "1191501824",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "my_bigball",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "335872",
+   "fs_size": "4096",
+   "fs_used": "4096",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "my_manifest",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "843776",
+   "fs_size": "757760",
+   "fs_used": "757760",
+   "fs_type": "erofs"
+  }
+ ],
+ "groups": [
+  {
+   "name": "qti_dynamic_partitions",
+   "maximum_size": "15028191232"
+  }
+ ],
+ "block_devices": [
+  {
+   "name": "super",
+   "size": "15032385536",
+   "block_size": "4096",
+   "alignment": "4096"
+  }
+ ],
+ "super_device": {
+  "name": "super",
+  "used_size": "15031336960",
+  "total_size": "15032385536"
+ }
+}

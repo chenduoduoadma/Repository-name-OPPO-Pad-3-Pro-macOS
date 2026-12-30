@@ -1,0 +1,34 @@
+{
+  "model": "OPD2401",
+  "project": "23926",
+  "node_names_matched": 56,
+  "selected_property_sets_matched": 56,
+  "reg": 41,
+  "fixed_nonzero_enabled_candidates": 36,
+  "zero_placeholders": 2,
+  "disabled_in_board": 3,
+  "dynamic": 15,
+  "fixed_union_bytes": 412590080,
+  "dynamic_requests_bytes": 451153920,
+  "fixed_overlaps": [
+    [
+      "aop_tme_uefi_merged_region@81c80000",
+      "botloader_mem@0x81CE4000",
+      65536
+    ]
+  ],
+  "reference_banks": 13,
+  "intersecting_banks_16k": 0,
+  "observed_memory_ids": "16–26 / 28–31 / 272–278 / 280–383",
+  "memory_id_count": 126,
+  "oneplus_high_bytes": 14854127616,
+  "oneplus_high_128_blocks": 111,
+  "oneplus_coarse_rounding_excess_bytes": 44040192,
+  "lun_count": 6,
+  "visible_partitions": 139,
+  "ufs_pairs_match": true,
+  "actual_memory_reg": null,
+  "actual_sector_size": null,
+  "actual_gpt_bounds": null,
+  "macos_boot_verified": false
+}
