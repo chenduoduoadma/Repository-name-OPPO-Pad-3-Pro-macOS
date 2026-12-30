@@ -1,0 +1,294 @@
+[
+  {
+    "base": 2,
+    "overlay": 3,
+    "model": "Qualcomm Technologies, Inc. Pineapple v2 SoC",
+    "msm": [
+      557,
+      131072
+    ],
+    "hardware_ids": [
+      50,
+      40,
+      24,
+      49,
+      33,
+      25,
+      48,
+      32
+    ],
+    "fragments_unresolved": [],
+    "reserved_count": 56,
+    "live_matches": 56,
+    "live_missing": [],
+    "extra": [],
+    "source_changes": [],
+    "fixed_active_count": 36,
+    "dynamic_count": 15,
+    "reference_bank_overlaps": [],
+    "memory": [
+      [
+        "/memory",
+        [
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "base": 2,
+    "overlay": 6,
+    "model": "Qualcomm Technologies, Inc. Pineapple v2 SoC",
+    "msm": [
+      557,
+      131072
+    ],
+    "hardware_ids": [
+      8,
+      10,
+      16
+    ],
+    "fragments_unresolved": [],
+    "reserved_count": 56,
+    "live_matches": 56,
+    "live_missing": [],
+    "extra": [],
+    "source_changes": [],
+    "fixed_active_count": 36,
+    "dynamic_count": 15,
+    "reference_bank_overlaps": [],
+    "memory": [
+      [
+        "/memory",
+        [
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "base": 3,
+    "overlay": 4,
+    "model": "Qualcomm Technologies, Inc. Pineapple SoC",
+    "msm": [
+      557,
+      65536
+    ],
+    "hardware_ids": [
+      50,
+      40,
+      24,
+      49,
+      33,
+      25,
+      48,
+      32
+    ],
+    "fragments_unresolved": [],
+    "reserved_count": 56,
+    "live_matches": 56,
+    "live_missing": [],
+    "extra": [],
+    "source_changes": [],
+    "fixed_active_count": 36,
+    "dynamic_count": 15,
+    "reference_bank_overlaps": [],
+    "memory": [
+      [
+        "/memory",
+        [
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "base": 3,
+    "overlay": 5,
+    "model": "Qualcomm Technologies, Inc. Pineapple SoC",
+    "msm": [
+      557,
+      65536
+    ],
+    "hardware_ids": [
+      8,
+      10,
+      16
+    ],
+    "fragments_unresolved": [],
+    "reserved_count": 56,
+    "live_matches": 56,
+    "live_missing": [],
+    "extra": [],
+    "source_changes": [],
+    "fixed_active_count": 36,
+    "dynamic_count": 15,
+    "reference_bank_overlaps": [],
+    "memory": [
+      [
+        "/memory",
+        [
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "base": 4,
+    "overlay": 3,
+    "model": "Qualcomm Technologies, Inc. PineappleP v2 SoC",
+    "msm": [
+      577,
+      131072
+    ],
+    "hardware_ids": [
+      50,
+      40,
+      24,
+      49,
+      33,
+      25,
+      48,
+      32
+    ],
+    "fragments_unresolved": [],
+    "reserved_count": 56,
+    "live_matches": 56,
+    "live_missing": [],
+    "extra": [],
+    "source_changes": [],
+    "fixed_active_count": 36,
+    "dynamic_count": 15,
+    "reference_bank_overlaps": [],
+    "memory": [
+      [
+        "/memory",
+        [
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "base": 4,
+    "overlay": 6,
+    "model": "Qualcomm Technologies, Inc. PineappleP v2 SoC",
+    "msm": [
+      577,
+      131072
+    ],
+    "hardware_ids": [
+      8,
+      10,
+      16
+    ],
+    "fragments_unresolved": [],
+    "reserved_count": 56,
+    "live_matches": 56,
+    "live_missing": [],
+    "extra": [],
+    "source_changes": [],
+    "fixed_active_count": 36,
+    "dynamic_count": 15,
+    "reference_bank_overlaps": [],
+    "memory": [
+      [
+        "/memory",
+        [
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "base": 5,
+    "overlay": 4,
+    "model": "Qualcomm Technologies, Inc. PineappleP SoC",
+    "msm": [
+      577,
+      65536
+    ],
+    "hardware_ids": [
+      50,
+      40,
+      24,
+      49,
+      33,
+      25,
+      48,
+      32
+    ],
+    "fragments_unresolved": [],
+    "reserved_count": 56,
+    "live_matches": 56,
+    "live_missing": [],
+    "extra": [],
+    "source_changes": [],
+    "fixed_active_count": 36,
+    "dynamic_count": 15,
+    "reference_bank_overlaps": [],
+    "memory": [
+      [
+        "/memory",
+        [
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "base": 5,
+    "overlay": 5,
+    "model": "Qualcomm Technologies, Inc. PineappleP SoC",
+    "msm": [
+      577,
+      65536
+    ],
+    "hardware_ids": [
+      8,
+      10,
+      16
+    ],
+    "fragments_unresolved": [],
+    "reserved_count": 56,
+    "live_matches": 56,
+    "live_missing": [],
+    "extra": [],
+    "source_changes": [],
+    "fixed_active_count": 36,
+    "dynamic_count": 15,
+    "reference_bank_overlaps": [],
+    "memory": [
+      [
+        "/memory",
+        [
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ]
+  }
+]

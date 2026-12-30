@@ -1,0 +1,654 @@
+[
+  {
+    "kind": "base",
+    "index": 0,
+    "offset": 18464768,
+    "bytes": 478025,
+    "sha256": "2bdcc2bc2e18bd52c254a9e60d853460548722d993004497d304242216126361",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Cliffs SoC"
+      ],
+      "compatible": [
+        "qcom,cliffs"
+      ],
+      "qcom,msm-id": [
+        "0x266",
+        "0x10000"
+      ],
+      "#address-cells": [
+        "0x2"
+      ],
+      "#size-cells": [
+        "0x2"
+      ],
+      "qcom,board-id": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    "nodes": 2953,
+    "reservations": []
+  },
+  {
+    "kind": "base",
+    "index": 1,
+    "offset": 18942793,
+    "bytes": 477656,
+    "sha256": "9ffeae7f583b94f5677c8fec793220d871593818c7feaeffefa5b831b6e700f0",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Cliffs 7 SoC"
+      ],
+      "compatible": [
+        "qcom,cliffs"
+      ],
+      "qcom,msm-id": [
+        "0x278",
+        "0x10000"
+      ],
+      "#address-cells": [
+        "0x2"
+      ],
+      "#size-cells": [
+        "0x2"
+      ],
+      "qcom,board-id": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    "nodes": 2950,
+    "reservations": []
+  },
+  {
+    "kind": "base",
+    "index": 2,
+    "offset": 19420449,
+    "bytes": 523276,
+    "sha256": "4fd293e287ffe28394017da3e8478dae122b14046362cfaafe0f16888f9ad877",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Pineapple v2 SoC"
+      ],
+      "compatible": [
+        "qcom,pineapple"
+      ],
+      "qcom,msm-id": [
+        "0x22d",
+        "0x20000"
+      ],
+      "#address-cells": [
+        "0x2"
+      ],
+      "#size-cells": [
+        "0x2"
+      ],
+      "qcom,board-id": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    "nodes": 3298,
+    "reservations": []
+  },
+  {
+    "kind": "base",
+    "index": 3,
+    "offset": 19943725,
+    "bytes": 592975,
+    "sha256": "7b641a35d0509e26b445f881e0c258776ca145ffdb05b20cc1ecb19584d383d7",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Pineapple SoC"
+      ],
+      "compatible": [
+        "qcom,pineapple"
+      ],
+      "qcom,msm-id": [
+        "0x22d",
+        "0x10000"
+      ],
+      "#address-cells": [
+        "0x2"
+      ],
+      "#size-cells": [
+        "0x2"
+      ],
+      "qcom,board-id": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    "nodes": 3650,
+    "reservations": []
+  },
+  {
+    "kind": "base",
+    "index": 4,
+    "offset": 20536700,
+    "bytes": 519290,
+    "sha256": "3eee44496dff364963f506c4667486b6d439b996005bb18d8bf5ba4e48262b3e",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. PineappleP v2 SoC"
+      ],
+      "compatible": [
+        "qcom,pineapplep"
+      ],
+      "qcom,msm-id": [
+        "0x241",
+        "0x20000"
+      ],
+      "#address-cells": [
+        "0x2"
+      ],
+      "#size-cells": [
+        "0x2"
+      ],
+      "qcom,board-id": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    "nodes": 3288,
+    "reservations": []
+  },
+  {
+    "kind": "base",
+    "index": 5,
+    "offset": 21055990,
+    "bytes": 589033,
+    "sha256": "ea107ba55f481e1b8277e6a5d5b638986ea8a5fb302ad19001549474d283392a",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. PineappleP SoC"
+      ],
+      "compatible": [
+        "qcom,pineapplep"
+      ],
+      "qcom,msm-id": [
+        "0x241",
+        "0x10000"
+      ],
+      "#address-cells": [
+        "0x2"
+      ],
+      "#size-cells": [
+        "0x2"
+      ],
+      "qcom,board-id": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    "nodes": 3640,
+    "reservations": []
+  },
+  {
+    "kind": "base",
+    "index": 6,
+    "offset": 21645023,
+    "bytes": 418818,
+    "sha256": "39897390128fadfa745eab95d5c4df1a55758ff9dee92e20970c4a4070bb850f",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Volcano SoC"
+      ],
+      "compatible": [
+        "qcom,volcano"
+      ],
+      "qcom,msm-id": [
+        "0x27c",
+        "0x10000"
+      ],
+      "#address-cells": [
+        "0x2"
+      ],
+      "#size-cells": [
+        "0x2"
+      ],
+      "qcom,board-id": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    "nodes": 2694,
+    "reservations": []
+  },
+  {
+    "kind": "base",
+    "index": 7,
+    "offset": 22063841,
+    "bytes": 418414,
+    "sha256": "2451f86443f5bd28abb2ae1de86e0203e5b7aeed4ca440e8ef4b9f3b9894626e",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Volcano6 SoC"
+      ],
+      "compatible": [
+        "qcom,volcano"
+      ],
+      "qcom,msm-id": [
+        "0x280",
+        "0x10000"
+      ],
+      "#address-cells": [
+        "0x2"
+      ],
+      "#size-cells": [
+        "0x2"
+      ],
+      "qcom,board-id": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    "nodes": 2692,
+    "reservations": []
+  },
+  {
+    "kind": "overlay",
+    "index": 0,
+    "offset": 288,
+    "bytes": 780933,
+    "sha256": "6f9cca18a6d4b429e8f3314b434a5d0c167e8d0c26965ae2bd454f1578734235",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Pineapple MTP,caihong"
+      ],
+      "compatible": [
+        "qcom,pineapple-mtp",
+        "qcom,pineapple",
+        "qcom,pineapplep-mtp",
+        "qcom,pineapplep",
+        "qcom,mtp"
+      ],
+      "qcom,msm-id": [
+        "0x22d",
+        "0x20000",
+        "0x241",
+        "0x20000"
+      ],
+      "qcom,board-id": [
+        "0x8",
+        "0x0"
+      ],
+      "oplus,project-id": [
+        "0x5da8",
+        "0x5daa"
+      ],
+      "oplus,hw-id": [
+        "0x8",
+        "0xa",
+        "0x10"
+      ]
+    },
+    "nodes": 2634,
+    "reservations": [],
+    "id": 0,
+    "rev": 0,
+    "custom": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "kind": "overlay",
+    "index": 1,
+    "offset": 781221,
+    "bytes": 780933,
+    "sha256": "565f5beb8c50e52b2d30a1eb5f6a5853859609db733cc611c7ad143aa17305d2",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Pineapple MTP,caihong"
+      ],
+      "compatible": [
+        "qcom,pineapple-mtp",
+        "qcom,pineapple",
+        "qcom,pineapplep-mtp",
+        "qcom,pineapplep",
+        "qcom,mtp"
+      ],
+      "qcom,msm-id": [
+        "0x22d",
+        "0x10000",
+        "0x241",
+        "0x10000"
+      ],
+      "qcom,board-id": [
+        "0x8",
+        "0x0"
+      ],
+      "oplus,project-id": [
+        "0x5da8",
+        "0x5daa"
+      ],
+      "oplus,hw-id": [
+        "0x8",
+        "0xa",
+        "0x10"
+      ]
+    },
+    "nodes": 2634,
+    "reservations": [],
+    "id": 0,
+    "rev": 0,
+    "custom": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "kind": "overlay",
+    "index": 2,
+    "offset": 1562154,
+    "bytes": 781113,
+    "sha256": "b08a84dcf03bbc1b51f9872d83143fbede458d7fb8ef8c5736a5425b01221d50",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Pineapple MTP,caihong"
+      ],
+      "compatible": [
+        "qcom,pineapple-mtp",
+        "qcom,pineapple",
+        "qcom,pineapplep-mtp",
+        "qcom,pineapplep",
+        "qcom,mtp"
+      ],
+      "qcom,msm-id": [
+        "0x22d",
+        "0x20000",
+        "0x241",
+        "0x20000"
+      ],
+      "qcom,board-id": [
+        "0x8",
+        "0x0"
+      ],
+      "oplus,project-id": [
+        "0x5da8",
+        "0x5daa"
+      ],
+      "oplus,hw-id": [
+        "0x32",
+        "0x28",
+        "0x18",
+        "0x31",
+        "0x21",
+        "0x19",
+        "0x30",
+        "0x20"
+      ]
+    },
+    "nodes": 2628,
+    "reservations": [],
+    "id": 0,
+    "rev": 0,
+    "custom": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "kind": "overlay",
+    "index": 3,
+    "offset": 2343267,
+    "bytes": 770554,
+    "sha256": "74971414020c1613b0ad9cb72bcc1fb47266f51136776dcea560bd4709015f92",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Pineapple MTP,caihong"
+      ],
+      "compatible": [
+        "qcom,pineapple-mtp",
+        "qcom,pineapple",
+        "qcom,pineapplep-mtp",
+        "qcom,pineapplep",
+        "qcom,mtp"
+      ],
+      "qcom,msm-id": [
+        "0x22d",
+        "0x20000",
+        "0x241",
+        "0x20000"
+      ],
+      "qcom,board-id": [
+        "0x8",
+        "0x0"
+      ],
+      "oplus,project-id": [
+        "0x5d76",
+        "0x5d77"
+      ],
+      "oplus,hw-id": [
+        "0x32",
+        "0x28",
+        "0x18",
+        "0x31",
+        "0x21",
+        "0x19",
+        "0x30",
+        "0x20"
+      ]
+    },
+    "nodes": 2601,
+    "reservations": [],
+    "id": 0,
+    "rev": 0,
+    "custom": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "kind": "overlay",
+    "index": 4,
+    "offset": 3113821,
+    "bytes": 770554,
+    "sha256": "4001d03d32c706efe0ef768345ceb8129ced019f700a3305d13cfa91952a1e9a",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Pineapple MTP,caihong"
+      ],
+      "compatible": [
+        "qcom,pineapple-mtp",
+        "qcom,pineapple",
+        "qcom,pineapplep-mtp",
+        "qcom,pineapplep",
+        "qcom,mtp"
+      ],
+      "qcom,msm-id": [
+        "0x22d",
+        "0x10000",
+        "0x241",
+        "0x10000"
+      ],
+      "qcom,board-id": [
+        "0x8",
+        "0x0"
+      ],
+      "oplus,project-id": [
+        "0x5d76",
+        "0x5d77"
+      ],
+      "oplus,hw-id": [
+        "0x32",
+        "0x28",
+        "0x18",
+        "0x31",
+        "0x21",
+        "0x19",
+        "0x30",
+        "0x20"
+      ]
+    },
+    "nodes": 2601,
+    "reservations": [],
+    "id": 0,
+    "rev": 0,
+    "custom": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "kind": "overlay",
+    "index": 5,
+    "offset": 3884375,
+    "bytes": 770370,
+    "sha256": "e7201c033ba3a44727d6c193f2e1061c66538cfb57d4bc0b33979040b8a8d28c",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Pineapple MTP,caihong"
+      ],
+      "compatible": [
+        "qcom,pineapple-mtp",
+        "qcom,pineapple",
+        "qcom,pineapplep-mtp",
+        "qcom,pineapplep",
+        "qcom,mtp"
+      ],
+      "qcom,msm-id": [
+        "0x22d",
+        "0x10000",
+        "0x241",
+        "0x10000"
+      ],
+      "qcom,board-id": [
+        "0x8",
+        "0x0"
+      ],
+      "oplus,project-id": [
+        "0x5d76",
+        "0x5d77"
+      ],
+      "oplus,hw-id": [
+        "0x8",
+        "0xa",
+        "0x10"
+      ]
+    },
+    "nodes": 2607,
+    "reservations": [],
+    "id": 0,
+    "rev": 0,
+    "custom": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "kind": "overlay",
+    "index": 6,
+    "offset": 4654745,
+    "bytes": 770370,
+    "sha256": "eca3d6c82d595cb7ace2117dbcd9903088e0da68a098ffaa9dfbd9224cb7cace",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Pineapple MTP,caihong"
+      ],
+      "compatible": [
+        "qcom,pineapple-mtp",
+        "qcom,pineapple",
+        "qcom,pineapplep-mtp",
+        "qcom,pineapplep",
+        "qcom,mtp"
+      ],
+      "qcom,msm-id": [
+        "0x22d",
+        "0x20000",
+        "0x241",
+        "0x20000"
+      ],
+      "qcom,board-id": [
+        "0x8",
+        "0x0"
+      ],
+      "oplus,project-id": [
+        "0x5d76",
+        "0x5d77"
+      ],
+      "oplus,hw-id": [
+        "0x8",
+        "0xa",
+        "0x10"
+      ]
+    },
+    "nodes": 2607,
+    "reservations": [],
+    "id": 0,
+    "rev": 0,
+    "custom": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "kind": "overlay",
+    "index": 7,
+    "offset": 5425115,
+    "bytes": 781113,
+    "sha256": "b3bf4bd8c715ecbd7bc1ca944a3a670a1813dfcc5520eb5b6d3e6f8a6da7661b",
+    "root": {
+      "model": [
+        "Qualcomm Technologies, Inc. Pineapple MTP,caihong"
+      ],
+      "compatible": [
+        "qcom,pineapple-mtp",
+        "qcom,pineapple",
+        "qcom,pineapplep-mtp",
+        "qcom,pineapplep",
+        "qcom,mtp"
+      ],
+      "qcom,msm-id": [
+        "0x22d",
+        "0x10000",
+        "0x241",
+        "0x10000"
+      ],
+      "qcom,board-id": [
+        "0x8",
+        "0x0"
+      ],
+      "oplus,project-id": [
+        "0x5da8",
+        "0x5daa"
+      ],
+      "oplus,hw-id": [
+        "0x32",
+        "0x28",
+        "0x18",
+        "0x31",
+        "0x21",
+        "0x19",
+        "0x30",
+        "0x20"
+      ]
+    },
+    "nodes": 2628,
+    "reservations": [],
+    "id": 0,
+    "rev": 0,
+    "custom": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]
