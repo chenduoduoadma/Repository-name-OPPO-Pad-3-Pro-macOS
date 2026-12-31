@@ -1,10 +1,15 @@
 # OPPO Pad 3 Pro 的 macOS 移植研究
 
-**国行 OPD2401 · 16 GB + 512 GB · 2026-12-30**
+**国行 OPD2401 · 16 GB + 512 GB · 更新至 2026-12-31**
 
-这台平板仍运行 ColorOS，Bootloader 处于锁定状态。三次测试均未建立可用的 Bootloader Fastboot 连接。**目前没有在 OPD2401 上启动 UEFI、XNU 或 macOS，也没有可刷写的镜像。**
+这台平板仍运行 ColorOS，Bootloader 处于锁定状态。已建立 Fastbootd 连接，但尚未建立可用的 Bootloader Fastboot 连接。**目前没有在 OPD2401 上启动 UEFI、XNU 或 macOS，也没有可刷写的镜像。**
 
 本仓库记录一台 OPD2401 与一加平板 Pro 移植项目的硬件差异。公开材料包括 Dot 的测试记录、筛选后的 Android 读数、源码定位表和可在电脑上复查的 Python 脚本。
+
+## 2026-12-31 进展
+
+[新一轮 Fastbootd / Bootloader Fastboot 实测及原厂降级记录](docs/2026-12-31-fastbootd.md)：ColorOS 17.0.0.101(CN01) 的 Fastbootd 已通过 Windows 驱动建立连接，实际查询返回 is-userspace=yes、unlocked=no、current-slot=a。随后从 Fastbootd 请求重启到 Bootloader，176 次 Fastboot 枚举无响应，平板正常返回 Android。官方助手已列出 ColorOS 16 降级选项，目前下载中；未确认降级成功或 BL 解锁。
+
 
 ## 2026-12-30 进展
 
@@ -22,7 +27,7 @@
 
 [完整报告、脚本与对照表](checks/firmware-f26/README.md)包含镜像来源、哈希、16 枚设备树清单和静态内存分析。固件中的 /memory/reg 仍是零值占位，**尚不能确定真实物理内存布局或安全启动配置**；未取得实机分区哈希、未独立验证 AVB 签名，也未进行刷写或 macOS 启动。仓库不包含厂商镜像。
 
-## 这台设备
+## 这台设备（2026-12-30 F.26 历史基线）
 
 | 项目 | 记录 |
 | --- | --- |
